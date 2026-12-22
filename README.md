@@ -78,7 +78,7 @@ supabase/            SQL for the testimonials table and avatar storage
 
 | To change | Edit |
 | --- | --- |
-| Name, bio, contact email, links, hero ticket and page metadata | `lib/siteConfig.ts` |
+| Name, bio, contact email and phone, links, hero ticket and page metadata | `lib/siteConfig.ts` |
 | Professional experience | `lib/professionalExperience.ts` |
 | Projects | `lib/portfolioProjects.ts` |
 | Tools and proficiency levels | `lib/portfolioTools.ts` |
