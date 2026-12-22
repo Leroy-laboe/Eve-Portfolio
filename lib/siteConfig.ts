@@ -4,19 +4,19 @@ export const siteConfig = {
   lastName: "Usaiwevhu",
   name: "EVElyn Usaiwevhu",
   fullName: "EVElyn Usaiwevhu",
-  subtitle: "Final-year Media & Communication student",
+  subtitle: "Media & Communication graduate",
   /** Titre onglet navigateur + cartes Open Graph / Twitter / messageries. */
-  shareTitleSuffix: "Media & Communication Student",
+  shareTitleSuffix: "Media & Communication Graduate",
   /** Texte affiché lors du partage du lien (meta + og:description + twitter:description). */
   metaDescription:
-    "Hello, I am EVElyn Usaiwevhu, a final-year Media and Communication student passionate about storytelling across journalism, broadcast, and film. I have experience in news writing, multimedia production, short films, and multi-camera broadcasting, creating engaging content that informs and connects diverse audiences.",
-  tagline: "Journalism · Broadcast · Film · Multimedia storytelling",
+    "Hello, I am EVElyn Usaiwevhu, a First Class Honours graduate with a Bachelor of Media and Communication, passionate about storytelling, strategic communication, and creativity across Public Relations, Marketing, Graphic Design, and Media Production.",
+  tagline: "Public Relations · Marketing · Graphic Design · Media Production",
   photo: "/yan-photo.jpg",
   links: {
     resume: "#",
     linkedin:
       "https://www.linkedin.com/in/evelyn-usaiwevhu-b73b842aa?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-    email: "yanliudesignlife@gmail.com",
+    email: "usaiwevhue2044@gmail.com",
     twitter: "#",
     figma: "#",
     unsplash: "#",
@@ -28,17 +28,23 @@ export const siteConfig = {
     red: "#",
     vibeCodingPlaylist: "#",
   },
+  /** About section. The first paragraph follows on from "Hello, I am <name>". */
   bio: [
     {
-      text: "Hello, I'm **EVElyn Usaiwevhu**, a final-year **Media and Communication** student passionate about **storytelling** across journalism, broadcast, and film.",
+      text: ", a First Class Honours graduate with a Bachelor of Media and Communication, passionate about storytelling, strategic communication, and creativity.",
     },
     {
-      text: "I work in **news writing**, **multimedia production**, **short films**, and **multi-camera broadcasting** — creating engaging content that informs and connects diverse audiences.",
+      text: "My interests span **Public Relations, Marketing, Graphic Design, and Media Production.** Through my academic projects and internship experience, I have developed practical skills in marketing strategy, social media management, promotional campaigns, graphic design, and multimedia production.",
     },
     {
-      text: "If you'd like to collaborate on stories that matter — let's connect.",
+      text: "I enjoy transforming ideas into engaging content and meaningful visual experiences that inform, connect, and inspire.",
     },
   ],
+  /** Text on the hero ticket. */
+  ticket: {
+    titleLines: ["CREATIVE", "COMMUNICATOR &", "VISUAL STORYTELLER"],
+    services: ["Public Relations", "Marketing Communications", "Graphic Design", "Multimedia"],
+  },
   connectUrl:
     "https://www.linkedin.com/in/evelyn-usaiwevhu-b73b842aa?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
   sections: [

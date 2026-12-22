@@ -6,6 +6,7 @@ import { EMAILJS_DEFAULT_TO_EMAIL } from "@/lib/emailJsClientConfig";
 import { sendEmailJsTemplate } from "@/lib/sendEmailJsTemplate";
 import { EasterEggCell, easterEggCells } from "./easter-egg";
 import { siteConfig } from "@/lib/siteConfig";
+import { renderBold } from "@/lib/renderBold";
 
 /* ── Animated arrow ── */
 const arrowPaths = [
@@ -343,7 +344,7 @@ export function ScrollRevealText() {
           <button
             type="button"
             className="group relative isolate mt-5 self-end inline-flex items-center gap-2.5 px-7 py-3 font-[family-name:var(--font-noto)] text-[15px] font-semibold tracking-[0.04em] text-[#3f2a1b] transition-all duration-200 hover:drop-shadow-[0_10px_18px_rgba(120,78,39,0.26)]"
-            style={{ transform: "rotate(10deg) translateX(176px) translateY(54px)" }}
+            style={{ transform: "rotate(10deg) translateX(20px) translateY(54px)" }}
             onClick={() => setIsCvModalOpen(true)}
           >
             <span
@@ -376,19 +377,25 @@ export function ScrollRevealText() {
         </div>
 
         <div className="w-full max-w-[520px] text-left lg:translate-x-[56px]">
-          <p
-            className="font-[family-name:var(--font-courier-prime)] text-[17px] md:text-[19px] text-stone-600 leading-[1.78] transition-all duration-700 ease-out text-justify"
+          <div
+            className="space-y-4 font-[family-name:var(--font-courier-prime)] text-[17px] leading-[1.7] text-stone-600 transition-all duration-700 ease-out md:text-[18px]"
             style={{
               opacity: visible ? 1 : 0,
               transform: visible ? "translateY(0)" : "translateY(20px)",
               transitionDelay: "0.3s",
             }}
           >
-            <span className="font-[family-name:var(--font-noto)] text-[20px] font-semibold tracking-[0.04em] text-[#553721] md:text-[24px]">
-              Hello, I am {siteConfig.name}
-            </span>
-            , a final-year Media and Communication student passionate about storytelling across journalism, broadcast, and film. I have experience in news writing, multimedia production, short films, and multi-camera broadcasting, creating engaging content that informs and connects diverse audiences.
-          </p>
+            {siteConfig.bio.map((paragraph, i) => (
+              <p key={paragraph.text}>
+                {i === 0 ? (
+                  <span className="font-[family-name:var(--font-noto)] text-[20px] font-semibold tracking-[0.04em] text-[#553721] md:text-[24px]">
+                    Hello, I am {siteConfig.name}
+                  </span>
+                ) : null}
+                {renderBold(paragraph.text)}
+              </p>
+            ))}
+          </div>
 
           <button
             type="button"
