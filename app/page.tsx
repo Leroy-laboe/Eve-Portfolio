@@ -7,7 +7,7 @@ import { EMAILJS_DEFAULT_TO_EMAIL } from "@/lib/emailJsClientConfig";
 import { sendEmailJsTemplate } from "@/lib/sendEmailJsTemplate";
 import { siteConfig } from "@/lib/siteConfig";
 import { portfolioProjects } from "@/lib/portfolioProjects";
-import { portfolioTools, TOOL_PROFICIENCY_LABEL, type ToolProficiency } from "@/lib/portfolioTools";
+import { portfolioTools, TOOL_GROUP_LABEL, TOOL_PROFICIENCY_LABEL, type ToolProficiency } from "@/lib/portfolioTools";
 import { capturedMomentSpreads } from "@/lib/capturedMoments";
 import { SKIP_OPENING_INTRO_FROM_PROJECT_KEY } from "@/lib/skipOpeningIntro";
 import { renderBold } from "@/lib/renderBold";
@@ -411,9 +411,9 @@ export default function Home() {
         <ScrollRevealText />
       </div>
 
-      <div id="portfolio" className="mx-auto mt-28 w-full max-w-[920px] scroll-mt-20 px-6 text-center md:mt-36 lg:mt-44">
       <ProfessionalExperience />
 
+      <div id="portfolio" className="mx-auto mt-28 w-full max-w-[920px] scroll-mt-20 px-6 text-center md:mt-36 lg:mt-44">
         <div className="flex justify-center">
           <h3 className="relative isolate px-5 py-2 font-[family-name:var(--font-noto)] text-[20px] font-semibold tracking-[0.06em] text-stone-800 md:text-[26px]">
             <span
@@ -540,8 +540,13 @@ export default function Home() {
       }`}>
         {visiblePortfolioItems.map((item, index) => (
           activePortfolioTab === "tools" ? (
+            <React.Fragment key={`${item.title}-${index}`}>
+            {"group" in item && item.group !== portfolioTools[index - 1]?.group ? (
+              <h4 className="col-span-full m-0 mt-2 flex w-full items-center gap-4 font-[family-name:var(--font-noto)] text-[16px] font-semibold tracking-[0.05em] text-[#6f5036] before:h-px before:flex-1 before:bg-[#c79f79]/50 after:h-px after:flex-1 after:bg-[#c79f79]/50 md:text-[18px]">
+                {TOOL_GROUP_LABEL[item.group]}
+              </h4>
+            ) : null}
             <div
-              key={`${item.title}-${index}`}
               className="flex w-full max-w-[156px] flex-col items-center gap-2 transition-transform duration-200 hover:-translate-y-1 sm:max-w-[200px]"
             >
               <div className="flex h-[84px] w-[84px] shrink-0 items-center justify-center sm:h-[96px] sm:w-[96px] md:h-[104px] md:w-[104px]">
@@ -562,7 +567,8 @@ export default function Home() {
                   {TOOL_PROFICIENCY_LABEL[item.proficiency]}
                 </span>
               ) : null}
-          </div>
+            </div>
+            </React.Fragment>
           ) : activePortfolioTab === "skills" ? (
             <div
               key={`${item.title}-${index}`}
@@ -956,13 +962,6 @@ export default function Home() {
                 </svg>
               </motion.a>
             </motion.div>
-              </div>
-            </div>
-          </div>
-
-          <div className="flex w-full max-w-[560px] justify-self-center lg:h-full lg:max-w-none lg:w-full lg:justify-self-stretch">
-            <form
-          className="relative flex h-full min-h-0 flex-col overflow-hidden border border-[#dcc7af]/80 bg-[#f8f2e8]/90 py-3 pl-7 pr-4 shadow-[0_18px_42px_rgba(80,52,22,0.16)]"
               <a
                 href={`mailto:${siteConfig.links.email}`}
                 className="group relative isolate mb-4 inline-flex max-w-full items-center gap-2.5 px-5 py-2.5 font-[family-name:var(--font-noto)] text-[14px] font-semibold tracking-[0.02em] text-[#553721] no-underline transition-transform duration-200 hover:-translate-y-0.5 sm:text-[16px]"
@@ -978,6 +977,13 @@ export default function Home() {
                 </svg>
                 {siteConfig.links.email}
               </a>
+              </div>
+            </div>
+          </div>
+
+          <div className="flex w-full max-w-[560px] justify-self-center lg:h-full lg:max-w-none lg:w-full lg:justify-self-stretch">
+            <form
+          className="relative flex h-full min-h-0 flex-col overflow-hidden border border-[#dcc7af]/80 bg-[#f8f2e8]/90 py-3 pl-7 pr-4 shadow-[0_18px_42px_rgba(80,52,22,0.16)]"
           style={{
             borderRadius: "24px 34px 24px 32px",
             clipPath: "polygon(1% 7%, 8% 1%, 95% 3%, 99% 11%, 97% 92%, 91% 99%, 4% 96%, 0% 88%)",
