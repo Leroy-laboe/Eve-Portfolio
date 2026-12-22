@@ -82,8 +82,9 @@ export function CapturedMomentsBook({ moments }: Props) {
   }, [flipMode]);
 
   const caption = moments[i].caption;
-  const frontPhotoSrc = moments[i].image;
-  const underPhotoSrc = moments[(i + 1) % n].image;
+  const frontPhoto = moments[i];
+  const underPhoto = moments[(i + 1) % n];
+  const underPhotoSrc = underPhoto.image;
 
   useEffect(() => {
     const link = document.createElement("link");
@@ -278,7 +279,7 @@ export function CapturedMomentsBook({ moments }: Props) {
         >
           {/* Une seule image « page suivante », toujours en dessous du feuillet */}
           <div className="pointer-events-none absolute inset-0 z-0" aria-hidden>
-            <PhotoFill src={underPhotoSrc} eager />
+            <PhotoFill src={underPhoto.image} position={underPhoto.position} eager />
           </div>
 
           <div
@@ -320,7 +321,7 @@ export function CapturedMomentsBook({ moments }: Props) {
                     transform: "translateZ(0.5px)",
                   }}
                 >
-                  <PhotoFill src={frontPhotoSrc} eager />
+                  <PhotoFill src={frontPhoto.image} position={frontPhoto.position} eager />
                 </div>
 
                 {/* Verso — pas d’image : papier léger translucide, la suivante devient lisible sous le papier */}
@@ -357,7 +358,7 @@ export function CapturedMomentsBook({ moments }: Props) {
   );
 }
 
-function PhotoFill({ src, eager }: { src: string; eager?: boolean }) {
+function PhotoFill({ src, position, eager }: { src: string; position?: string; eager?: boolean }) {
   return (
     <img
       src={src}
@@ -366,6 +367,7 @@ function PhotoFill({ src, eager }: { src: string; eager?: boolean }) {
       loading={eager ? "eager" : "lazy"}
       decoding="async"
       className="pointer-events-none h-full w-full object-cover object-center select-none block"
+      style={position ? { objectPosition: position } : undefined}
     />
   );
 }
