@@ -1,11 +1,12 @@
 # Evelyn Usaiwevhu | Portfolio
 
-Personal portfolio for Evelyn Usaiwevhu, a final-year Media and Communication student working across journalism, broadcast and film. The site is styled as an interactive scrapbook, with an animated intro, desk objects and handwritten details.
+Personal portfolio for Evelyn Usaiwevhu, a First Class Honours Media and Communication graduate working across public relations, marketing, graphic design and media production. The site is styled as an interactive scrapbook, with an animated intro, desk objects and handwritten details.
 
 ## Features
 
 - Animated opening sequence and custom cursor effects
 - Separate hero layouts for desktop and mobile
+- Professional experience section
 - Portfolio section with tabs for projects, certificates, tools and skills
 - A detail page for each project at `/projects/[slug]`
 - "Captured moments" photo book
@@ -77,7 +78,8 @@ supabase/            SQL for the testimonials table and avatar storage
 
 | To change | Edit |
 | --- | --- |
-| Name, bio, links and page metadata | `lib/siteConfig.ts` |
+| Name, bio, contact email, links, hero ticket and page metadata | `lib/siteConfig.ts` |
+| Professional experience | `lib/professionalExperience.ts` |
 | Projects | `lib/portfolioProjects.ts` |
 | Tools and proficiency levels | `lib/portfolioTools.ts` |
 | Photo book images and captions | `lib/capturedMoments.ts` |
