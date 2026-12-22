@@ -1,3 +1,5 @@
+import { siteConfig } from "./siteConfig";
+
 /**
  * Identifiants EmailJS utilisés par le SDK navigateur (exposés au client comme NEXT_PUBLIC_*).
  * Les variables d'environnement priment si elles sont définies (.env.local, Vercel, etc.).
@@ -21,4 +23,4 @@ export function getEmailJsClientConfig() {
 }
 
 /** Destinataire par défaut pour Contact / Request CV (paramètre template EmailJS {{to_email}}). */
-export const EMAILJS_DEFAULT_TO_EMAIL = "usaiwevhue@gmail.com";
+export const EMAILJS_DEFAULT_TO_EMAIL = siteConfig.links.email;

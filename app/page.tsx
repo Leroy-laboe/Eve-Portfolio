@@ -962,6 +962,21 @@ export default function Home() {
           <div className="flex w-full max-w-[560px] justify-self-center lg:h-full lg:max-w-none lg:w-full lg:justify-self-stretch">
             <form
           className="relative flex h-full min-h-0 flex-col overflow-hidden border border-[#dcc7af]/80 bg-[#f8f2e8]/90 py-3 pl-7 pr-4 shadow-[0_18px_42px_rgba(80,52,22,0.16)]"
+              <a
+                href={`mailto:${siteConfig.links.email}`}
+                className="group relative isolate mb-4 inline-flex max-w-full items-center gap-2.5 px-5 py-2.5 font-[family-name:var(--font-noto)] text-[14px] font-semibold tracking-[0.02em] text-[#553721] no-underline transition-transform duration-200 hover:-translate-y-0.5 sm:text-[16px]"
+              >
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-0 -z-10 rotate-[-1deg] rounded-[24px] bg-[#f3e8d9] shadow-[0_8px_18px_rgba(80,52,22,0.12)] transition-transform duration-200 group-hover:scale-105"
+                  style={{ clipPath: "polygon(2% 10%, 97% 3%, 99% 88%, 4% 97%)" }}
+                />
+                <svg className="h-5 w-5 shrink-0 text-[#8d5f35]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M4 6h16v12H4z" />
+                  <path d="m4 8 8 6 8-6" />
+                </svg>
+                {siteConfig.links.email}
+              </a>
           style={{
             borderRadius: "24px 34px 24px 32px",
             clipPath: "polygon(1% 7%, 8% 1%, 95% 3%, 99% 11%, 97% 92%, 91% 99%, 4% 96%, 0% 88%)",
