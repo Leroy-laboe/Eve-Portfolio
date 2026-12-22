@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" rx="40" fill="#ffffff"/>
+  <!-- Initiales EU — lisibles en petite taille (onglet navigateur) -->
+  <g fill="#292524">
+    <path d="M46 52h54v18H68v26h28v18H68v26h38v18H46V52z"/>
+    <path d="M118 52h20v82q0 26 22 26t22-26V52h20v86q0 40-42 40t-42-40V52z"/>
+  </g>
+</svg>
