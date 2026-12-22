@@ -23,6 +23,7 @@ import { YellowDotCursor } from "./components/yellow-dot-cursor";
 import { MobileBanner } from "./components/mobile-banner";
 import { MobileHero } from "./components/mobile-hero";
 import { MediaTicket } from "./components/media-ticket";
+import { ProfessionalExperience } from "./components/professional-experience";
 import { CapturedMomentsBook } from "./components/captured-moments-book";
 
 const toolProficiencyBadgeClass: Record<ToolProficiency, string> = {
@@ -410,6 +411,8 @@ export default function Home() {
       </div>
 
       <div id="portfolio" className="mx-auto mt-28 w-full max-w-[920px] scroll-mt-20 px-6 text-center md:mt-36 lg:mt-44">
+      <ProfessionalExperience />
+
         <div className="flex justify-center">
           <h3 className="relative isolate px-5 py-2 font-[family-name:var(--font-noto)] text-[20px] font-semibold tracking-[0.06em] text-stone-800 md:text-[26px]">
             <span
