@@ -6,6 +6,7 @@ import { siteConfig } from "@/lib/siteConfig";
 const navLinks = [
   { label: "Home", href: "#home-root" },
   { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
   { label: "Portfolio", href: "#portfolio" },
   { label: "Contact", href: "#contact" },
 ];
@@ -69,7 +70,7 @@ export function NavHeader() {
       >
         <div
           ref={innerRef}
-          className="mx-auto flex max-w-[1200px] items-center gap-4 px-4 py-3 sm:gap-8 sm:px-6 md:py-3.5 lg:max-w-[1280px] lg:gap-10 lg:px-8"
+          className="mx-auto flex max-w-[1200px] flex-col items-center gap-2 px-4 py-2.5 sm:flex-row sm:gap-8 sm:py-3 sm:px-6 md:py-3.5 lg:max-w-[1280px] lg:gap-10 lg:px-8"
         >
           <a
             href="#home-root"
@@ -87,7 +88,7 @@ export function NavHeader() {
             </span>
           </a>
 
-          <ul className="m-0 flex min-w-0 flex-1 list-none flex-row flex-nowrap items-baseline justify-end gap-x-5 overflow-x-auto overscroll-x-contain pb-0.5 pt-px [-ms-overflow-style:none] [scrollbar-width:none] sm:gap-x-7 md:gap-x-9 [&::-webkit-scrollbar]:hidden">
+          <ul className="m-0 flex w-full min-w-0 list-none flex-row flex-nowrap items-baseline justify-between gap-x-2 overflow-x-auto p-0 sm:flex-1 sm:justify-end overscroll-x-contain pb-0.5 pt-px [-ms-overflow-style:none] [scrollbar-width:none] sm:gap-x-7 md:gap-x-9 [&::-webkit-scrollbar]:hidden">
             {navLinks.map((link, index) => {
               const shape = NAV_UNDERLINE_SHAPE[index % 4];
 
@@ -97,7 +98,7 @@ export function NavHeader() {
                     href={link.href}
                     className={[
                       "group/nav relative isolate inline-block whitespace-nowrap px-0.5 pb-1.5 pt-px",
-                      "font-[family-name:var(--font-noto)] text-[15px] font-semibold leading-none tracking-[0.045em] text-[#6f5036]",
+                      "font-[family-name:var(--font-noto)] text-[13px] font-semibold leading-none tracking-[0.02em] text-[#6f5036] sm:text-[15px] sm:tracking-[0.045em]",
                       "no-underline outline-none transition-[color] duration-200",
                       "hover:text-[#3d2819] focus-visible:text-[#3d2819] focus-visible:ring-2 focus-visible:ring-[#DBB591]/65 focus-visible:ring-offset-2 focus-visible:ring-offset-[#FAF8F5] md:text-[16px]",
                     ].join(" ")}

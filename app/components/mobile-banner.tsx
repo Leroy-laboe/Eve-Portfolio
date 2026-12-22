@@ -10,7 +10,7 @@ export function MobileBanner() {
     <AnimatePresence>
       {!dismissed && (
         <motion.div
-          className="lg:hidden sticky top-[44px] z-[999] mx-4 mt-1 mb-0 flex items-center gap-3 px-4 py-3 rounded-2xl shadow-lg border border-stone-700/30"
+          className="lg:hidden relative sm:sticky sm:top-[56px] z-[999] mx-4 mt-1 mb-0 flex items-center gap-3 px-4 py-3 rounded-2xl shadow-lg border border-stone-700/30"
           style={{ background: "rgba(28,25,23,0.92)", backdropFilter: "blur(12px)" }}
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
