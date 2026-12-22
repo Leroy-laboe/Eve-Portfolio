@@ -964,7 +964,7 @@ export default function Home() {
             </motion.div>
               <a
                 href={`mailto:${siteConfig.links.email}`}
-                className="group relative isolate mb-4 inline-flex max-w-full items-center gap-2.5 px-5 py-2.5 font-[family-name:var(--font-noto)] text-[14px] font-semibold tracking-[0.02em] text-[#553721] no-underline transition-transform duration-200 hover:-translate-y-0.5 sm:text-[16px]"
+                className="group relative isolate mb-3 inline-flex max-w-full items-center gap-2.5 px-5 py-2.5 font-[family-name:var(--font-noto)] text-[14px] font-semibold tracking-[0.02em] text-[#553721] no-underline transition-transform duration-200 hover:-translate-y-0.5 sm:text-[16px]"
               >
                 <span
                   aria-hidden="true"
@@ -976,6 +976,20 @@ export default function Home() {
                   <path d="m4 8 8 6 8-6" />
                 </svg>
                 {siteConfig.links.email}
+              </a>
+              <a
+                href={`tel:${siteConfig.links.phone.replace(/\s/g, "")}`}
+                className="group relative isolate mb-4 inline-flex max-w-full items-center gap-2.5 px-5 py-2.5 font-[family-name:var(--font-noto)] text-[14px] font-semibold tracking-[0.02em] text-[#553721] no-underline transition-transform duration-200 hover:-translate-y-0.5 sm:text-[16px]"
+              >
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-0 -z-10 rotate-[1deg] rounded-[24px] bg-[#f3e8d9] shadow-[0_8px_18px_rgba(80,52,22,0.12)] transition-transform duration-200 group-hover:scale-105"
+                  style={{ clipPath: "polygon(3% 4%, 98% 9%, 97% 96%, 2% 90%)" }}
+                />
+                <svg className="h-5 w-5 shrink-0 text-[#8d5f35]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                {siteConfig.links.phone}
               </a>
               </div>
             </div>

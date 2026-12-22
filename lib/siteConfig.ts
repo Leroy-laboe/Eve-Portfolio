@@ -17,6 +17,7 @@ export const siteConfig = {
     linkedin:
       "https://www.linkedin.com/in/evelyn-usaiwevhu-b73b842aa?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
     email: "usaiwevhue2044@gmail.com",
+    phone: "+263 79 107 3371",
     twitter: "#",
     figma: "#",
     unsplash: "#",
