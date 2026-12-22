@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { siteConfig } from "@/lib/siteConfig";
+import { MediaTicket } from "./media-ticket";
 
 /* ── Dot matrix data ── */
 const FIGMA_COLS = 18;
@@ -129,7 +130,7 @@ export function MobileHero() {
             style={{ transform: ticketTapped ? "scale(1.08) rotate(1deg)" : "rotate(4deg)" }}
             onPointerDown={(e) => { e.stopPropagation(); setTicketTapped(t => !t); }}
           >
-            <img src="/ticket.png" alt="Media pass ticket" className="w-full rounded-sm shadow-md" draggable={false} />
+            <MediaTicket className="block w-full rounded-sm shadow-md" />
             {ticketTapped && (
               <div className="absolute inset-0 overflow-hidden pointer-events-none">
                 <div

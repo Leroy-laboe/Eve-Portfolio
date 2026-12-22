@@ -22,6 +22,7 @@ import { OpeningAnimation } from "./components/opening-animation";
 import { YellowDotCursor } from "./components/yellow-dot-cursor";
 import { MobileBanner } from "./components/mobile-banner";
 import { MobileHero } from "./components/mobile-hero";
+import { MediaTicket } from "./components/media-ticket";
 import { CapturedMomentsBook } from "./components/captured-moments-book";
 
 const toolProficiencyBadgeClass: Record<ToolProficiency, string> = {
@@ -318,12 +319,7 @@ export default function Home() {
           className="hidden lg:block absolute right-[80px] top-[100px] z-[35] w-[370px] rotate-[4deg] transition-transform duration-300 ease-out hover:scale-[1.5] hover:rotate-[1deg] group/ticket hero-entrance"
           style={{ willChange: "transform", animation: "hero-fade-in 0.7s cubic-bezier(0.4,0,0.2,1) 3.25s both" }}
         >
-          <img
-            src="/ticket.png"
-            alt="Media pass ticket"
-            className="w-full opacity-95"
-            draggable={false}
-          />
+          <MediaTicket className="block w-full opacity-95" />
           {/* Scan shimmer effect */}
           <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-0 group-hover/ticket:opacity-100">
             <div

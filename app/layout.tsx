@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Source_Code_Pro, Noto_Sans, Courier_Prime, Caveat } from "next/font/google";
+import { Antonio, Source_Code_Pro, Noto_Sans, Courier_Prime, Caveat } from "next/font/google";
 import { siteConfig } from "@/lib/siteConfig";
 import "./globals.css";
 
@@ -23,6 +23,12 @@ const caveat = Caveat({
   weight: ["400", "500", "600"],
   subsets: ["latin"],
   variable: "--font-handwriting",
+});
+
+const antonio = Antonio({
+  weight: "700",
+  subsets: ["latin"],
+  variable: "--font-ticket",
 });
 
 export const metadata: Metadata = {
@@ -54,7 +60,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${sourceCodePro.variable} ${notoSans.variable} ${courierPrime.variable} ${caveat.variable}`}>
+    <html lang="en" className={`${sourceCodePro.variable} ${notoSans.variable} ${courierPrime.variable} ${caveat.variable} ${antonio.variable}`}>
       <head>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=psychiatry,sunny" />
         <link rel="preload" href="/mac-folder-back-opt.svg" as="image" />
