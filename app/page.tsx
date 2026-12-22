@@ -136,6 +136,7 @@ export default function Home() {
       { title: "Certificate 06", href: "#", image: "/certificates/certificate6.jpg" },
       { title: "Certificate 07", href: "#", image: "/certificates/certificate3.jpg" },
       { title: "Certificate 08", href: "#", image: "/certificates/certificate4.jpg" },
+      { title: "Certificate 09", href: "#", image: "/certificates/certificate9.jpg" },
     ],
     tools: portfolioTools,
     skills: [
